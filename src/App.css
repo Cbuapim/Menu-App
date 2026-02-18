@@ -1,38 +1,118 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+body {
+  background-color: #1a1a1a;
+  color: #e8d5b7;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
   min-height: 100vh;
+}
+
+.App {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.wine-header {
+  text-align: center;
+  padding: 40px 20px;
+  border-bottom: 2px solid #6b2737;
+  margin-bottom: 40px;
+}
+
+.wine-header h1 {
+  font-size: 3rem;
+  color: #c8a96e;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.wine-header p {
+  font-size: 1rem;
+  color: #9a8a7a;
+  font-style: italic;
+}
+
+.menu {
+  margin-bottom: 50px;
+}
+
+.menu h1 {
+  font-size: 1.8rem;
+  color: #c8a96e;
+  border-left: 4px solid #6b2737;
+  padding-left: 16px;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+}
+
+.menuItems {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 16px;
 }
 
-.App-link {
-  color: #61dafb;
+.menu-item {
+  background-color: #242424;
+  border: 1px solid #3a2a2a;
+  border-radius: 8px;
+  padding: 20px 24px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto auto;
+  gap: 6px;
+  transition: border-color 0.2s ease;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.menu-item:hover {
+  border-color: #6b2737;
+}
+
+.menu-item h2 {
+  font-size: 1.2rem;
+  color: #e8d5b7;
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.menu-item span {
+  font-size: 1.2rem;
+  color: #c8a96e;
+  font-weight: bold;
+  grid-column: 2;
+  grid-row: 1;
+  text-align: right;
+}
+
+.menu-item p {
+  font-size: 0.9rem;
+  color: #9a8a7a;
+  line-height: 1.6;
+  font-style: italic;
+  grid-column: 1 / 3;
+  grid-row: 2;
+}
+
+.menu-item button {
+  grid-column: 1 / 3;
+  grid-row: 3;
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #6b2737;
+  color: #e8d5b7;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.menu-item button:hover {
+  background-color: #8b3347;
 }
